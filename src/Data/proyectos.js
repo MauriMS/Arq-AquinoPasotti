@@ -143,4 +143,23 @@ export const proyectos = [
     carpeta: 'viviendas_colectivas',
     ...fotosDe('viviendas_colectivas'),
   },
+  {
+    id: 'proyecto-8',
+    nombre: 'patio urbano',
+    nombre_en: 'urban courtyard',
+    ubicacion: 'resistencia, provincia del chaco, argentina.',
+    ubicacion_en: 'resistencia city, chaco province, argentina.',
+    superficieTerreno: '1581m2',
+    superficieConstruida: '200,15m2',
+    anio: '1992',
+    rama: 'arquitectura',
+    tipo: 'comercial',
+    cliente: 'empresa comercial',
+    cliente_en: 'commercial enterprise',
+    memoria: "inmueble en zona residencial exclusivo más antigua de la ciudad, con edificaciones bajas o un piso alto, de buenas cualidades constructivas, sobre una de las avenidas principales de acceso y de mejor arquitectura paisajista.\nprograma de necesidades para desarrollar un espacio de actividades comerciales y recreativas consistente en locales comerciales varios para renta, local gastronómico, salón de usos múltiples destinado a actividades culturales y “patio” al aire libre para las actividades de variada naturaleza, oficinas administrativas y servicios comunes.\nse adoptó un partido central con espacios perimetrales rodeados de grandes espacios verdes de muy buena calidad paisajística, siendo que la provincia se encuentra en la zona térmica muy calidad húmeda se trató de privilegiar los jardines y el arbolado para proveer de sombras y bajar las temperaturas en épocas de verano; con ingresos por ambas calles.\nel escalonamiento de las plantas sobre el frente y al suroeste permite buenas terrazas para expansiones de las salas de estar hacia la avenida principal.\nla materialidad es tradicional/convencional partiendo de una estructura resistente de tipo muro portantes con una modulación clara y sencilla, vigas y losas de h°a°, con los muros portantes del tipo de ladrillos comunes macizos a la vista, todo natural crudo y a la vista.",
+    memoria_en: "a property located in one of the city’s oldest, most exclusive residential areas—characterized by low-rise or single-story buildings and high-quality construction—situated along a major access avenue known for its superior landscape architecture.\nthe project brief calls for a space dedicated to commercial and recreational activities, comprising various retail units for lease, a dining establishment, a multi-purpose hall for cultural events, an open-air \"courtyard\" for diverse activities, administrative offices, and shared amenities.\nthe design adopts a central layout with peripheral spaces, all surrounded by extensive, high-quality green areas. given the province’s hot, humid climate, the design prioritizes gardens and tree cover to provide shade and lower temperatures during the summer; access points are provided from both streets.\nthe stepped configuration of the floor levels along the front and the southwest side creates spacious terraces, allowing indoor areas to extend outward toward the main avenue.\nthe material palette is traditional and conventional, featuring a load-bearing wall structure with a clear, simple modular design. it incorporates reinforced concrete beams and slabs, with exposed solid brick load-bearing walls—all left in their raw, natural, and visible state.",
+    carpeta: 'patio_urbano',
+    ...fotosDe('patio_urbano'),
+  },
+  
 ];

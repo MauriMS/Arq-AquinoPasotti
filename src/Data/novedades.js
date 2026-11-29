@@ -1,17 +1,17 @@
-import img1 from '../assets/img-novedades/1-nazca2005.jpg'
-import img2 from '../assets/img-novedades/casa-energetica.png'
+import img1 from '../assets/img-novedades/certificado.jpg'
 
 export const novedades = [
   {
-    id: 'nueva-naza',
-    titulo: 'comenzó la construcción de nazca',
-    titulo_en: 'construction of nazca has begun',
-    fecha: '2026-08-10',
-    resumen: 'arrancamos con los trabajos de fundación de nuestro nuevo proyecto en desierto de nazca (400km al sur de lima), perú.',
-    resumen_en: 'we started the foundation work of our new project in the nazca desert (400km south of lima), peru.',
-    contenido: 'lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letrasets Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum.',
-    contenido_en: 'lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letrasets Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum.',
+    id: 'certificacion-etiquetador-viviendas',
+    titulo: 'certificación como etiquetador de viviendas (pronev)',
+    titulo_en: 'certification in residential energy labeling (pronev)',
+    fecha: '2026-11-06',
+    resumen: 'el arq. daniel h. aquino pasotti completó el curso de etiquetadores de viviendas (capsf - pronev) y quedó habilitado para emitir etiquetas de eficiencia energética en todo el país.',
+    resumen_en: 'architect daniel h. aquino pasotti completed the residential energy labeling course (capsf - pronev) and is authorized to issue energy efficiency labels nationwide.',
+    contenido: 'el arq. daniel h. aquino pasotti ha completado satisfactoriamente los estudios del "curso de etiquetadores de viviendas", dictado conjuntamente por el colegio de arquitectos de la provincia de santa fe (capsf) y el programa nacional de etiquetado de viviendas (pronev).\nhabiendo obtenido la certificación correspondiente y su inscripción en el registro oficial, se encuentra debidamente habilitado para realizar evaluaciones y emitir etiquetas de eficiencia energética de viviendas en todo el territorio de la república argentina.',
+    contenido_en: 'architect daniel h. aquino pasotti has successfully completed the "residential energy labeling course," offered jointly by the college of architects of the province of santa fe (capsf) and the national residential energy labeling program (pronev).\nhaving obtained the relevant certification and completed registration in the official registry, he is duly authorized to conduct energy efficiency assessments and issue energy efficiency labels for residential properties throughout the argentine republic.',
     imagen: img1,
   },
+  
 
 ];
