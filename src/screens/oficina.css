@@ -95,6 +95,9 @@
 .architect-item:hover .architect-img {
   transform: scale(1.06);
 }
+.architect-img-3 {
+  object-position: center 15%;
+}
 
 /* Leyenda que aparece sobre la foto al hacer hover */
 .architect-caption {

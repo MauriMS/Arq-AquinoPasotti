@@ -5,9 +5,9 @@ import Footer from '../components/Footer.jsx';
 import TituloPagina from '../components/TituloPagina.jsx';
 import SubNav from '../components/SubNav.jsx';
 
-import arq1 from '../assets/logo2.jpg';
-import arq2 from '../assets/logo2.jpg';
-import arq3 from '../assets/logo2.jpg';
+import arq1 from '../assets/img-oficina/imgOff1.jpg';
+import arq2 from '../assets/img-oficina/imgOff2.jpg';
+import arq3 from '../assets/img-oficina/imgOff3.jpg';
 
 function Oficina() {
   const { t } = useLanguage();
@@ -58,19 +58,19 @@ function Oficina() {
           <div className="architect-item">
             <img src={arq1} alt="Arquitecto 1" className="architect-img" />
             <div className="architect-caption">
-              <span>Arq. Aquino Pasotti</span>
+              <span>Arq. Huberto Daniel Aquino Fernández 1941-2020</span>
             </div>
           </div>
           <div className="architect-item">
             <img src={arq2} alt="Arquitecto 2" className="architect-img" />
             <div className="architect-caption">
-              <span>Arq. Daniel Aquino Pasotti</span>
+              <span>Ing. Cira Aquino </span>
             </div>
           </div>
           <div className="architect-item">
-            <img src={arq3} alt="Arquitecto 3" className="architect-img" />
+            <img src={arq3} alt="Arquitecto 3" className="architect-img architect-img-3" />
             <div className="architect-caption">
-              <span>Ing. Aquino Pasotti</span>
+              <span>Arq. Daniel Aquino Pasotti</span>
             </div>
           </div>
         </div>
