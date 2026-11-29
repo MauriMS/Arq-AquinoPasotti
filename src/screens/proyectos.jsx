@@ -23,7 +23,11 @@ function Proyectos() {
               key={p.id}
               style={{ animationDelay: `${i * 0.06}s` }}
             >
-              <img src={p.cover} alt={field(p, 'nombre')} className="proyecto-cover" />
+              <img
+                src={p.cover}
+                alt={field(p, 'nombre')}
+                className={`proyecto-cover ${p.coverContain ? 'proyecto-cover-contain' : ''}`}
+              />
               <div className="proyecto-overlay">
                 <span>{field(p, 'nombre')}</span>
               </div>

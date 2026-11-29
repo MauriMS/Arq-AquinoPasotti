@@ -57,7 +57,10 @@
 .proyecto-card:hover .proyecto-cover {
   transform: scale(1.06);
 }
-
+.proyecto-cover-contain {
+  object-fit: contain;
+  background-color: #ffffff; /* igual al fondo de la página */
+}
 .proyecto-overlay {
   position: absolute;
   inset: 0;

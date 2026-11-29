@@ -16,6 +16,10 @@
   height: 100%;
   object-fit: cover;
 }
+.foto-carrusel-contain {
+  object-fit: contain;
+  background-color: #ffffff; /* color de las franjas laterales */
+}
 
 /* flechas de navegacion */
 
