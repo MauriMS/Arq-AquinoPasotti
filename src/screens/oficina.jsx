@@ -64,13 +64,13 @@ function Oficina() {
           <div className="architect-item">
             <img src={arq2} alt="Arquitecto 2" className="architect-img" />
             <div className="architect-caption">
-              <span>Ing. Cira Aquino </span>
+              <span>Ing. Cira MR. Aquino </span>
             </div>
           </div>
           <div className="architect-item">
             <img src={arq3} alt="Arquitecto 3" className="architect-img architect-img-3" />
             <div className="architect-caption">
-              <span>Arq. Daniel Aquino Pasotti</span>
+              <span>Arq. Daniel H. Aquino Pasotti</span>
             </div>
           </div>
         </div>

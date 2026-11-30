@@ -10,8 +10,8 @@ import 'swiper/css/navigation';
 import 'swiper/css/effect-fade';
 
 import foto1 from '../assets/1-vista-3d.jpeg'; 
-import foto2 from '../assets/img-proyectos/edificio_uberto1ro/00_3D_IA.jpg'; 
-import foto3 from '../assets/img-proyectos/tienda_jungle/1-fachada.jpg'; 
+import foto2 from '../assets/portada2.jpg'; 
+import foto3 from '../assets/portada3.jpg'; 
 
 
 function Home() {
@@ -34,13 +34,13 @@ function Home() {
         </SwiperSlide>
         
         <SwiperSlide>
-          <img src={foto2} alt="Obra 2" className="foto-carrusel" />
+          <img src={foto2} alt="Obra 2" className="foto-carrusel " />
         </SwiperSlide>
 
         <SwiperSlide>
-          <img src={foto3} alt="Obra 3" className="foto-carrusel foto-carrusel-contain" />
+          <img src={foto3} alt="Obra 3" className="foto-carrusel " />
         </SwiperSlide>
-        
+
       </Swiper>
 
       <footer className="home-footer">

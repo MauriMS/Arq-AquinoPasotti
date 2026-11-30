@@ -74,7 +74,7 @@ export const proyectos = [
     nombre_en: 'jungle store',
     ubicacion: 'corrientes capital, provincia de corrientes, argentina.',
     ubicacion_en: 'corrientes city, province of corrientes, argentina.',
-    superficie: '30,50m2',
+    superficieConstruida: '30,50m2',
     anio: '2010',
     rama: 'arquitectura',
     tipo: 'comercial',
