@@ -31,9 +31,10 @@ function ProyectoDetalle() {
     if (!lightboxOpen) return;
 
     const handleKeyDown = (e) => {
+      const cant = proyecto?.imagenes?.length || 0;
       if (e.key === 'Escape') setLightboxOpen(false);
-      if (e.key === 'ArrowRight') setIndex((i) => (i + 1) % total);
-      if (e.key === 'ArrowLeft') setIndex((i) => (i - 1 + total) % total);
+      if (e.key === 'ArrowRight') setIndex((i) => (i + 1) % cant);
+      if (e.key === 'ArrowLeft') setIndex((i) => (i - 1 + cant) % cant);
     };
 
     document.body.style.overflow = 'hidden';
@@ -43,8 +44,7 @@ function ProyectoDetalle() {
       document.body.style.overflow = '';
       window.removeEventListener('keydown', handleKeyDown);
     };
-    
-  }, [lightboxOpen]);
+  }, [lightboxOpen, proyecto]);
 
   if (!proyecto) {
     return (
@@ -62,6 +62,21 @@ function ProyectoDetalle() {
   const total = proyecto.imagenes.length;
   const prev = () => setIndex((i) => (i - 1 + total) % total);
   const next = () => setIndex((i) => (i + 1) % total);
+
+  // Se guardan los valores para poder ocultar los campos que vienen vacíos
+  const ubicacion = field(proyecto, 'ubicacion');
+  const cliente = field(proyecto, 'cliente');
+  const colaboracion = field(proyecto, 'colaboracion') || proyecto.colaboracion;
+  const memoria = field(proyecto, 'memoria');
+  // si falta la clave 'detalle.colaboracion' en las traducciones, usa un texto por defecto
+  const etiquetaTraducida = t('detalle.colaboracion');
+  const etiquetaColaboracion =
+    !etiquetaTraducida || etiquetaTraducida === 'detalle.colaboracion'
+      ? 'colaboración:'
+      : etiquetaTraducida;
+  // algunos proyectos tienen superficieTerreno_en; si no, se usa el valor base
+  const superficieTerreno =
+    field(proyecto, 'superficieTerreno') || proyecto.superficieTerreno;
 
   return (
     <div className="detalle-page">
@@ -109,28 +124,50 @@ function ProyectoDetalle() {
 
         <h1 className="detalle-titulo">{field(proyecto, 'nombre')}</h1>
 
-        <p className="detalle-field">
-          <strong>{t('detalle.ubicacion')}</strong> {field(proyecto, 'ubicacion')}
-        </p>
-        <p className="detalle-field">
-          <strong>{t('detalle.superficieLote')}</strong> {proyecto.superficieTerreno}
-        </p>
-        <p className="detalle-field">
-          <strong>{t('detalle.superficie')}</strong> {proyecto.superficieConstruida}
-        </p>
+        {ubicacion && (
+          <p className="detalle-field">
+            <strong>{t('detalle.ubicacion')}</strong> {ubicacion}
+          </p>
+        )}
 
-        <p className="detalle-field">
-          <strong>{t('detalle.anio')}</strong> {proyecto.anio}
-        </p>
+        {superficieTerreno && (
+          <p className="detalle-field">
+            <strong>{t('detalle.superficieLote')}</strong> {superficieTerreno}
+          </p>
+        )}
 
-        <p className="detalle-field">
-          <strong>{t('detalle.cliente')}</strong> {field(proyecto, 'cliente')}
-        </p>
+        {proyecto.superficieConstruida && (
+          <p className="detalle-field">
+            <strong>{t('detalle.superficie')}</strong> {proyecto.superficieConstruida}
+          </p>
+        )}
 
-        <h2 className="detalle-memoria-title">{t('detalle.memoria')}</h2>
-        <div className="detalle-memoria">
-          <p>{field(proyecto, 'memoria')}</p>
-        </div>
+        {proyecto.anio && (
+          <p className="detalle-field">
+            <strong>{t('detalle.anio')}</strong> {proyecto.anio}
+          </p>
+        )}
+
+        {cliente && (
+          <p className="detalle-field">
+            <strong>{t('detalle.cliente')}</strong> {cliente}
+          </p>
+        )}
+
+        {colaboracion && (
+          <p className="detalle-field">
+            <strong>{etiquetaColaboracion}</strong> {colaboracion}
+          </p>
+        )}
+
+        {memoria && (
+          <>
+            <h2 className="detalle-memoria-title">{t('detalle.memoria')}</h2>
+            <div className="detalle-memoria">
+              <p>{memoria}</p>
+            </div>
+          </>
+        )}
       </div>
 
       {lightboxOpen && (
