@@ -59,7 +59,7 @@
 }
 .proyecto-cover-contain {
   object-fit: contain;
-  background-color: #ffffff; /* igual al fondo de la página */
+  background-color: #ffffff; 
 }
 .proyecto-overlay {
   position: absolute;
