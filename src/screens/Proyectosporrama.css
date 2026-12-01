@@ -133,7 +133,10 @@
 .rama-card:hover .rama-cover {
   transform: scale(1.06);
 }
-
+.rama-cover-contain{
+  object-fit: contain;
+  background-color: #ffffff;
+}
 .rama-overlay {
   position: absolute;
   inset: 0;

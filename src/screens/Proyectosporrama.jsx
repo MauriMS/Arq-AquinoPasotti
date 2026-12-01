@@ -62,7 +62,11 @@ function ProyectosPorRama({ rama }) {
                 key={`${filtro}-${p.id}`}
                 style={{ animationDelay: `${i * 0.06}s` }}
               >
-                <img src={p.cover} alt={field(p, 'nombre')} className="rama-cover" />
+                <img
+                  src={p.cover}
+                  alt={field(p, 'nombre')}
+                  className={`rama-cover ${p.coverContain ? 'rama-cover-contain' : ''}`}
+                />
                 <div className="rama-overlay">
                   <span>{field(p, 'nombre')}</span>
                 </div>
