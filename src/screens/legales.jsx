@@ -2,22 +2,18 @@ import React from 'react';
 import './legales.css';
 import { useLanguage } from '../Traduccion/languagecontext.jsx';
 import Footer from '../components/Footer.jsx';
-import TituloPagina from '../components/TituloPagina.jsx';
-import SubNav from '../components/SubNav.jsx';
+import CabeceraFija from '../components/CabeceraFija.jsx';
 
 import logo from '../assets/logo3.jpg';
-
-// Mismo PDF que usa el SubNav (en la carpeta /public)
-const PDF_LEGALES = './terminos-legales.pdf';
+import { pdfLegales } from '../Data/legalesPdf.js';
 
 function Legales() {
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
   const l = (key) => t(`legales.${key}`);
 
   return (
     <div className="legales-page page-con-footer">
-      <SubNav grupo="legales" />
-      <TituloPagina>{l('title')}</TituloPagina>
+      <CabeceraFija grupo="legales" titulo={l('title')} />
       <div className="legales-container">
 
         <div className="legales-content">
@@ -45,7 +41,7 @@ function Legales() {
           </footer>
 
           <a
-            href={PDF_LEGALES}
+            href={pdfLegales(lang)}
             target="_blank"
             rel="noopener noreferrer"
             className="legales-logo-link"
