@@ -21,6 +21,12 @@ export function LanguageProvider({ children }) {
     }
   }, [lang]);
 
+  // Mantiene <html lang="..."> igual al idioma elegido, para que el navegador
+  // no ofrezca traducir la página automáticamente.
+  useEffect(() => {
+    document.documentElement.lang = lang;
+  }, [lang]);
+
   // Cambio de idioma con crossfade suave (View Transitions API).
   // Si el navegador no la soporta, o la persona pidió reducir movimiento,
   // el cambio es instantáneo como antes.
