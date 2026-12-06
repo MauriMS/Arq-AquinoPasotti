@@ -1,5 +1,5 @@
 import { Link, useLocation } from 'react-router-dom';
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import logo from "../assets/logo3.jpg"; 
 import { useLanguage } from '../Traduccion/languagecontext.jsx';
 import './Nav.css';
@@ -21,6 +21,30 @@ function Nav() {
 
   const [isVisible, setIsVisible] = useState(true);
   const [lastScrollY, setLastScrollY] = useState(0);
+  const navRef = useRef(null);
+
+  // Avisa al resto de la página si el nav está escondido (lo usa CabeceraFija)
+  useEffect(() => {
+    document.documentElement.dataset.navOculto = isVisible ? 'false' : 'true';
+  }, [isVisible]);
+
+  useEffect(() => {
+    return () => {
+      delete document.documentElement.dataset.navOculto;
+    };
+  }, []);
+
+  // Guarda el alto real del nav en --nav-alto (cambia en celulares)
+  useEffect(() => {
+    const el = navRef.current;
+    if (!el) return;
+    const medir = () =>
+      document.documentElement.style.setProperty('--nav-alto', `${el.offsetHeight}px`);
+    medir();
+    const observer = new ResizeObserver(medir);
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
 
   useEffect(() => {
     if (isHome) return;
@@ -56,7 +80,7 @@ function Nav() {
   }, [lastScrollY, isHome]);
 
   return (
-    <nav className={`navbar ${isHome || isContacto ? 'nav-transparent' : 'nav-solid'} ${isVisible ? '' : 'nav-hidden'}`}>
+    <nav ref={navRef} className={`navbar ${isHome || isContacto ? 'nav-transparent' : 'nav-solid'} ${isVisible ? '' : 'nav-hidden'}`}>
 
       <div className="navbar-row">
         <div className="brand-group">
