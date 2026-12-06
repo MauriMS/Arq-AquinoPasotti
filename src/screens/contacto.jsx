@@ -4,7 +4,7 @@ import './contacto.css';
 import { useLanguage } from '../Traduccion/languagecontext.jsx';
 import Footer from '../components/Footer.jsx';
 import TituloPagina from '../components/TituloPagina.jsx';
-import fotoFondo from '../assets/1-vista-3d.jpeg';
+import fotoFondo from '../assets/portada1.jpg';
 
 
 
@@ -73,14 +73,14 @@ function Contacto() {
               </div>
             </div>
 
-            <div className="contacto-field-row">
+            {/* <div className="contacto-field-row">
               <span className="contacto-field-label">{t('contacto.telefonos')}</span>
               <div className="contacto-field-value">
                 
                 <p>+54 9 362 4629733  (es).</p>
                 <p>+54 9 362 490 0180 (en).</p>
               </div>
-            </div>
+            </div> */}
             
             <div className="contacto-field-row">
               <span className="contacto-field-label">{t('contacto.mail')}</span>

@@ -4,8 +4,8 @@
   box-sizing: border-box;
   width: 100%;
   height: 100vh;
-  height: 100dvh;      /* sin scroll en escritorio */
-  overflow: hidden;
+  height: 100dvh;
+  overflow-x: hidden;
   font-family: 'Arial', sans-serif;
   color: #666;
   background-color: #ffffff;
@@ -17,11 +17,11 @@
   padding-bottom: 0;
 }
 
-/* Titulo y fondo: la foto se agranda con lo que sobra de pantalla */
+/* Foto y contenido ocupan la misma altura en escritorio. */
 .contacto-hero {
   position: relative;
-  flex: 1 1 0;         /* ocupa todo el alto que sobra */
-  min-height: 210px;   /* el título está a 130px del borde */
+  flex: 1 1 50%;
+  min-height: 0;
   width: 100%;
   overflow: hidden;
 }
@@ -58,12 +58,13 @@
   );
 }
 
-/* Mapa y datos: el mapa se estira para tener la misma altura que el texto */
+/* Mapa y datos comparten el mismo alto que la foto. */
 .contacto-lower {
-  flex: 0 0 auto;
+  flex: 1 1 50%;
+  min-height: 0;
   display: flex;
   gap: 70px;
-  align-items: stretch;
+  align-items: flex-start;
   background-color: #373737fc;
   margin: 0;
   padding: clamp(20px, 4vh, 50px) 5rem 56px 5rem; /* abajo queda lugar para el footer */
@@ -74,7 +75,8 @@
   position: relative;
   flex: 0 0 46%;
   min-width: 280px;
-  min-height: 260px;
+  height: 100%;
+  max-height: 420px;
   border: 1px solid rgba(255, 255, 255, 0.5);
   overflow: hidden;
 }
@@ -231,7 +233,48 @@
 }
 
 
-/* Pantallas bajas: se compactan los textos para seguir sin scroll */
+/* Notebooks y tablets horizontales: menos separación y textos un poco más chicos */
+@media (min-width: 901px) and (max-width: 1250px) {
+  .contacto-lower {
+    gap: 40px;
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+
+  .contacto-map {
+    flex-basis: 42%;
+  }
+
+  .contacto-tagline {
+    flex-wrap: wrap;
+    font-size: 1.15rem;
+  }
+
+  .contacto-footer-nav {
+    gap: 10px 22px;
+  }
+
+  .contacto-footer-nav a {
+    font-size: 1.05rem;
+  }
+
+  .contacto-field-row {
+    gap: 30px;
+  }
+
+  .contacto-field-label {
+    flex-basis: 130px;
+    font-size: 1.1rem;
+  }
+
+  .contacto-field-value p,
+  .contacto-mail-link {
+    font-size: 1.1rem;
+    overflow-wrap: anywhere;
+  }
+}
+
+/* Pantallas bajas: se compactan los textos y la foto para que todo entre */
 @media (min-width: 901px) and (max-height: 760px) {
   .contacto-field-value p,
   .contacto-mail-link,
@@ -251,24 +294,30 @@
   .contacto-page {
     height: auto;
     min-height: 100vh;
-    overflow: visible;
+    min-height: 100dvh;
   }
 
   .contacto-hero {
     flex: none;
-    height: 260px;
+    height: 240px;
   }
 
   .contacto-lower {
     flex-direction: column;
-    padding: 40px 24px 70px;
-    gap: 32px;
+    align-items: stretch;   /* en columna, que mapa y datos ocupen todo el ancho */
+    padding: 32px 24px 70px;
+    gap: 28px;
   }
 
   .contacto-map {
     flex: none;
     width: 100%;
-    height: 300px;
+    min-width: 0;
+    height: clamp(240px, 55vw, 360px);
+  }
+
+  .contacto-info {
+    min-width: 0;
   }
 
   .contacto-field-row {
