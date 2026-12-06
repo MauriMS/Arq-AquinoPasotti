@@ -9,7 +9,7 @@ import 'swiper/css/pagination';
 import 'swiper/css/navigation';
 import 'swiper/css/effect-fade';
 
-import foto1 from '../assets/1-vista-3d.jpeg'; 
+import foto1 from '../assets/portada1.jpg'; 
 import foto2 from '../assets/portada2.jpg'; 
 import foto3 from '../assets/portada3.jpg'; 
 
