@@ -3,7 +3,7 @@ import './novedades.css';
 import { novedades } from '../Data/novedades';
 import { useLanguage } from '../Traduccion/languagecontext.jsx';
 import Footer from '../components/Footer.jsx';
-import TituloPagina from '../components/TituloPagina.jsx';
+import CabeceraFija from '../components/CabeceraFija.jsx';
 
 function Novedades() {
   const { t, field, lang } = useLanguage();
@@ -19,7 +19,7 @@ function Novedades() {
 
   return (
     <div className="novedades-page page-con-footer">
-      <TituloPagina>{t('novedades.title')}</TituloPagina>
+      <CabeceraFija titulo={t('novedades.title')} />
       <div className="novedades-container">
 
         <div className="novedades-grid">
