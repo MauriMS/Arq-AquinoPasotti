@@ -1,0 +1,38 @@
+/* SubNav + título: quedan fijos arriba al hacer scroll.
+   El SubNav (position: absolute) se posiciona respecto de este contenedor,
+   así que se mueve junto con el título. */
+.cabecera-fija {
+  position: sticky;
+  top: 0;
+  z-index: 5;                /* debajo del nav */
+  background-color: #ffffff; /* tapa lo que pasa por detrás */
+  padding-top: 94px;         /* antes 130px: menos espacio entre subnav y título */
+  padding-bottom: 5px;
+  transition: transform 0.35s ease;
+}
+
+/* Cuando el nav se esconde, la cabecera sube a ocupar su lugar */
+/* Nav.jsx marca <html data-nav-oculto="true"> cuando el nav se esconde
+   (al bajar el scroll) y guarda su alto real en --nav-alto */
+html[data-nav-oculto='true'] .cabecera-fija {
+  transform: translateY(calc(-1 * var(--nav-alto, 70px)));
+}
+
+/* Línea fina debajo del título: va del borde izquierdo de la primera tarjeta
+   al borde derecho de la tercera (mismo margen lateral que .proyectos-container) */
+.cabecera-fija.con-linea::after {
+  content: '';
+  position: absolute;
+  left: 4rem;
+  right: 4rem;
+  bottom: 0;
+  height: 1px;
+  background-color: #cfcfcf;
+}
+
+@media (max-width: 700px) {
+  .cabecera-fija.con-linea::after {
+    left: 1.5rem;
+    right: 1.5rem;
+  }
+}
