@@ -4,8 +4,7 @@ import './Proyectosporrama.css';
 import { proyectos } from '../Data/proyectos.js';
 import { useLanguage } from '../Traduccion/languagecontext.jsx';
 import Footer from '../components/Footer.jsx';
-import TituloPagina from '../components/TituloPagina.jsx';
-import SubNav from '../components/SubNav.jsx';
+import CabeceraFija from '../components/CabeceraFija.jsx';
 
 function ProyectosPorRama({ rama }) {
   const { t, field } = useLanguage();
@@ -35,11 +34,8 @@ function ProyectosPorRama({ rama }) {
 
   return (
     <div className="rama-page page-con-footer">
-      <SubNav grupo="proyectos" />
-      <TituloPagina className="rama-title">{titulo}</TituloPagina>
-      <div className="rama-container">
-
-        <div className="rama-header">
+      <CabeceraFija grupo="proyectos" titulo={titulo} tituloClassName="rama-title" linea>
+        <div className="rama-filtros-fijos">
           <div className="rama-filtros">
             {filtros.map((f) => (
               <button
@@ -52,6 +48,8 @@ function ProyectosPorRama({ rama }) {
             ))}
           </div>
         </div>
+      </CabeceraFija>
+      <div className="rama-container">
 
         {proyectosFiltrados.length > 0 ? (
           <div className="rama-grid">

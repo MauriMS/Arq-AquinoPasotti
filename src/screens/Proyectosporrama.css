@@ -1,15 +1,16 @@
 .rama-page {
   width: 100%;
   min-height: 100vh;
-  padding-top: 130px; /* nav + botones de sección */
+  padding-top: 0; /* el espacio del nav lo da .cabecera-fija */
   background-color: #ffffff;
   font-family: 'Arial', sans-serif;
   color: #666;
 }
 
+
 .rama-container {
   margin: 0;
-  padding: 0 4rem 60px; /* mismo margen lateral que el nav y el título */
+  padding: 16px 4rem 60px; /* mismo margen lateral que el nav y el título */
 }
 
 .rama-back {
@@ -42,6 +43,12 @@
   border-bottom: 1px solid #ddd;
 }
 
+
+/* Contenedor de los filtros dentro de la cabecera fija: mismo margen lateral
+   que la grilla para que queden alineados con las tarjetas */
+.rama-filtros-fijos {
+  padding: 8px 4rem 0;
+}
 
 /* Filtros por categoría */
 .rama-filtros {
@@ -181,7 +188,7 @@
   }
 
   .rama-page {
-    padding-top: 130px;
+    padding-top: 0;
   }
 
   .rama-filtros {
@@ -197,7 +204,11 @@
 
 @media (max-width: 700px) {
   .rama-container {
-    padding: 0 1.5rem 40px;
+    padding: 16px 1.5rem 40px;
+  }
+
+  .rama-filtros-fijos {
+    padding: 6px 1.5rem 0;
   }
 
   .rama-header {
