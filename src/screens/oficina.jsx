@@ -2,8 +2,7 @@ import React from 'react';
 import './oficina.css'; // o './off2.css' dependiendo del nombre real de tu archivo CSS
 import { useLanguage } from '../Traduccion/languagecontext.jsx';
 import Footer from '../components/Footer.jsx';
-import TituloPagina from '../components/TituloPagina.jsx';
-import SubNav from '../components/SubNav.jsx';
+import CabeceraFija from '../components/CabeceraFija.jsx';
 
 import arq1 from '../assets/img-oficina/imgOff1.jpg';
 import arq2 from '../assets/img-oficina/imgOff2.jpg';
@@ -15,8 +14,7 @@ function Oficina() {
 
   return (
     <div className="oficina-page page-con-footer">
-      <SubNav grupo="oficina" />
-      <TituloPagina>{o('title')}</TituloPagina>
+      <CabeceraFija grupo="oficina" titulo={o('title')} />
       <div className="oficina-container">
         
 
