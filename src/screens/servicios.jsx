@@ -2,8 +2,7 @@ import React from 'react';
 import './servicios.css';
 import { useLanguage } from '../Traduccion/languagecontext.jsx';
 import Footer from '../components/Footer.jsx';
-import TituloPagina from '../components/TituloPagina.jsx';
-import SubNav from '../components/SubNav.jsx';
+import CabeceraFija from '../components/CabeceraFija.jsx';
 
 import foto1 from '../assets/logo2.jpg';
 import foto2 from '../assets/logo2.jpg';
@@ -13,8 +12,7 @@ function Servicios() {
 
   return (
     <div className="servicios-page page-con-footer">
-      <SubNav grupo="oficina" />
-      <TituloPagina>{t('servicios.titulo')}</TituloPagina>
+      <CabeceraFija grupo="oficina" titulo={t('servicios.titulo')} />
       <div className="servicios-container">
 
         <div className="servicios-texto">

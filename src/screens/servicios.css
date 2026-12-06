@@ -1,7 +1,7 @@
 .servicios-page {
   width: 100%;
   min-height: 100vh;
-  padding-top: 130px; 
+  padding-top: 0; /* el espacio del nav lo da .cabecera-fija */
   background-color: #ffffff;
   font-family: 'Arial', sans-serif;
   color: #666;
@@ -69,7 +69,7 @@
 
 @media (max-width: 560px) {
   .servicios-page {
-    padding-top: 130px;
+    padding-top: 0;
   }
 
   .servicios-fotos {
