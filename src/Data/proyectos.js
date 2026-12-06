@@ -109,8 +109,8 @@ export const proyectos = [
   },
   {
     id: 'proyecto-6',
-    nombre: 'edificio uberto 1°',
-    nombre_en: 'uberto 1° building',
+    nombre: 'edificio huberto 1°',
+    nombre_en: 'huberto 1° building',
     ubicacion: 'resistencia, provincia del chaco, argentina.',
     ubicacion_en: 'resistencia city, chaco province, argentina.',
     superficieTerreno: '775m2 (25m de frente por 31m fondo)',
