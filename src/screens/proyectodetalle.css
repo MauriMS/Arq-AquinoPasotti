@@ -13,9 +13,25 @@
   min-width: 320px;
   height: 100vh;
   box-sizing: border-box;
-  padding: 110px 50px 60px;
+  padding: 110px 50px 0;
   color: #666;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Volver + título: quedan fijos */
+.detalle-info-header {
+  flex-shrink: 0;
+}
+
+/* Todo lo de abajo hace scroll */
+.detalle-info-scroll {
+  flex: 1;
+  min-height: 0;
   overflow-y: auto;
+  padding-bottom: 60px;
+  padding-right: 8px;
 }
 
 .detalle-back {
@@ -289,8 +305,14 @@
   .detalle-info {
     width: 100%;
     height: auto;
-    overflow-y: visible;
+    display: block;
+    overflow: visible;
     padding: 100px 24px 30px;
+  }
+
+  .detalle-info-scroll {
+    overflow: visible;
+    padding: 0;
   }
 
   .detalle-carousel {

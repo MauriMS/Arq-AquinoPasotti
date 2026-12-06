@@ -118,12 +118,15 @@ function ProyectoDetalle() {
       </div>
 
       <div className="detalle-info">
-        <button className="detalle-back" onClick={() => navigate('/proyectos')}>
-          &larr; {t('detalle.volver')}
-        </button>
+        <div className="detalle-info-header">
+          <button className="detalle-back" onClick={() => navigate('/proyectos')}>
+            &larr; {t('detalle.volver')}
+          </button>
 
-        <h1 className="detalle-titulo">{field(proyecto, 'nombre')}</h1>
+          <h1 className="detalle-titulo">{field(proyecto, 'nombre')}</h1>
+        </div>
 
+        <div className="detalle-info-scroll">
         {ubicacion && (
           <p className="detalle-field">
             <strong>{t('detalle.ubicacion')}</strong> {ubicacion}
@@ -168,6 +171,7 @@ function ProyectoDetalle() {
             </div>
           </>
         )}
+        </div>
       </div>
 
       {lightboxOpen && (
