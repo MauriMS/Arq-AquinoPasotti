@@ -3,16 +3,18 @@
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  padding-top: 130px;
+  padding-top: 0;
   background-color: #ffffff;
   font-family: 'Arial', sans-serif;
   color: #666;
 
 }
 
+
+
 .proyectos-container {
   margin: 0;
-  padding: 0 4rem 60px; /* mismo margen lateral que el nav y el título */
+  padding: 1rem 4rem 60px; /* mismo margen lateral que el nav y el título */
 }
 
 
@@ -99,7 +101,7 @@
   }
 
   .proyectos-page {
-    padding-top: 130px;
+    padding-top: 0;
   }
 }
 

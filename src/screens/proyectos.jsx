@@ -3,16 +3,14 @@ import './proyectos.css';
 import { proyectos } from '../Data/proyectos.js';
 import { useLanguage } from '../Traduccion/languagecontext.jsx';
 import Footer from '../components/Footer.jsx';
-import TituloPagina from '../components/TituloPagina.jsx';
-import SubNav from '../components/SubNav.jsx';
+import CabeceraFija from '../components/CabeceraFija.jsx';
 
 function Proyectos() {
   const { t, field } = useLanguage();
 
   return (
     <div className="proyectos-page page-con-footer">
-      <SubNav grupo="proyectos" />
-      <TituloPagina>{t('proyectos.title')}</TituloPagina>
+      <CabeceraFija grupo="proyectos" titulo={t('proyectos.title')} linea />
       <div className="proyectos-container">
 
         <div className="proyectos-grid">
