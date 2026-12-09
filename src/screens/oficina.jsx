@@ -56,7 +56,11 @@ function Oficina() {
           <div className="architect-item">
             <img src={arq1} alt="Arquitecto 1" className="architect-img" />
             <div className="architect-caption">
-              <span>Arq. Huberto Daniel Aquino Fernández 1941-2020</span>
+              <span>
+                Arq. Huberto Daniel Aquino Fernández
+                <br />
+                1941-2020
+              </span>
             </div>
           </div>
           <div className="architect-item">
